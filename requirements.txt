@@ -1,0 +1,21 @@
+pandas
+numpy
+requests
+sqlalchemy
+pyodbc
+matplotlib
+duckdb
+pyarrow
+ipykernel
+jupyter
+# Fase 1 (semanas 4–9)
+neo4j
+pymongo
+dbt-duckdb
+# Fase 2 (semanas 10–17)
+pydantic
+langchain
+langchain-ollama
+neo4j-graphrag
+# Trilha complementar
+pyspark
